@@ -9,7 +9,7 @@ var story=document.getElementById('story'),pin=document.getElementById('pin'),cv
 var caps=[].slice.call(document.querySelectorAll('.cap')),bar=document.getElementById('bar'),hint=document.getElementById('hint');
 if(calm||slow){document.body.classList.add('static');document.getElementById('still').src=wide?'img/still-w.jpg':'img/still-p.jpg';return;}
 var imgs=new Array(N),ok=new Array(N),W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2);
-function size(){W=pin.clientWidth;H=pin.clientHeight;cv.width=W*dpr;cv.height=H*dpr;last=-1;}
+function size(){var vh=window.innerHeight||pin.clientHeight;W=Math.min(pin.clientWidth,window.innerWidth||pin.clientWidth);H=Math.min(pin.clientHeight||vh,Math.ceil(vh*1.3));cv.width=W*dpr;cv.height=H*dpr;last=-1;}
 function name(i){return dir+'f'+('00'+(i+1)).slice(-3)+'.webp';}
 function load(i,cb){if(imgs[i])return;var im=new Image();im.onload=function(){ok[i]=1;if(cb)cb();};im.src=name(i);imgs[i]=im;}
 var last=-1,cur=0,target=0;
