@@ -16,8 +16,8 @@ header.top .btn{padding:9px 16px;font-size:14px}
 #cv{position:absolute;inset:0;width:100%;height:100%;display:block}
 #still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
 .cap{position:absolute;inset:0;opacity:0;pointer-events:none;will-change:opacity,transform}
-.cap h2{margin:0;font-size:clamp(24px,6.2vw,52px);line-height:1.08;text-shadow:0 2px 24px rgba(0,0,0,.6)}
-.cap h2 em{font-style:normal;color:var(--gold)}
+.cap h1,.cap h2{margin:0;font-size:clamp(24px,6.2vw,52px);line-height:1.08;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.cap h1 em,.cap h2 em{font-style:normal;color:var(--gold)}
 .cap p{margin:12px 0 0;font-size:clamp(15px,3.8vw,19px);color:var(--ink);text-shadow:0 1px 14px rgba(0,0,0,.8);max-width:36ch}
 .kicker{display:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px;font-weight:600}
 .big{font-size:clamp(54px,17vw,120px)!important;color:var(--gold)}
@@ -36,7 +36,7 @@ header.top .btn{padding:9px 16px;font-size:14px}
  .box{display:block;position:absolute;top:50%;transform:translateY(-50%);width:min(30vw,440px)}
  .cap .h,.cap .p{position:static;padding:0;text-align:left}
  .cap .p p{margin:12px 0 0}
- .cap h2{font-size:clamp(34px,3.6vw,58px)}
+ .cap h1,.cap h2{font-size:clamp(34px,3.6vw,58px)}
  .cap p{font-size:clamp(16px,1.35vw,20px)}
  .cap.left .box{left:6vw}.cap.right .box{right:6vw}
  .cap.center .box{left:50%;transform:translate(-50%,-50%);text-align:center;width:min(70vw,780px)}
