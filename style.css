@@ -139,7 +139,7 @@ header.top .btn.sm{margin-left:auto;white-space:nowrap}
 .mainnav{margin-left:auto}
 @media(min-width:1000px){.mainnav{display:flex}header.top .btn.sm{margin-left:0}.mm{display:none}}
 @media(max-width:999px){.mainnav{display:none}}
-.mm{position:relative}
+.mm{position:relative;padding:0;border:0}
 .mm summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:12px;font-size:0}
 .mm summary::-webkit-details-marker{display:none}
 .mm summary span,.mm summary span:before,.mm summary span:after{display:block;width:20px;height:2px;background:var(--gold2);position:relative;content:""}
