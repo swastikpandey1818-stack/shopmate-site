@@ -1,0 +1,31 @@
+# ShopMate
+
+> ShopMate is an Android billing and inventory app for Indian shops, made by Swastik Pandey. It makes GST invoices as PDF, scans barcodes with the phone camera, tracks customer dues with WhatsApp reminders, and shows Day Book and reports. Launch price Rs. 499 (list price Rs. 1000) for one shop and up to 2 phones. The app is in English and Hindi.
+
+## Key facts
+- Platform: Android only. Download the APK from https://shopmate-site.netlify.app/#download. It is not on the Play Store.
+- Price: Rs. 499 launch price (crossed-out price Rs. 1000), updated 2026-12-05. One licence per shop, up to 2 phones.
+- Refund: full refund if the licence fails to activate and cannot be fixed within 7 days of payment.
+- Data: bills and customers are stored on the owner's phone. Backup and restore is built in.
+- Shop types: Jewellery, General / Kirana, Electronics, Medical, Clothing & Footwear, Other.
+- Barcodes: a barcode carries only a number. The app can fill name and brand for many packaged items from a public database; the price is entered once.
+- Contact: phone and WhatsApp 9839965406.
+
+## Pages
+- [Home](https://shopmate-site.netlify.app/): overview, features, screens, price, download and FAQ
+- [Kirana store billing app](https://shopmate-site.netlify.app/kirana-store-billing-app): units, low-stock alerts, barcode billing
+- [Jewellery shop billing app](https://shopmate-site.netlify.app/jewellery-shop-billing-app): weight billing, making charges, gold and silver rate, old-metal exchange
+- [Electronics shop billing app](https://shopmate-site.netlify.app/electronics-shop-billing-app): brand, warranty and serial / IMEI on the bill
+- [Medical store billing app](https://shopmate-site.netlify.app/medical-store-billing-app): batch number, expiry date and alerts
+- [Clothing and footwear billing app](https://shopmate-site.netlify.app/clothing-store-billing-app): size, colour, brand and season stock
+- [Barcode billing app](https://shopmate-site.netlify.app/barcode-billing-app): scan to bill and scan to add stock
+
+## Policies
+- [Privacy](https://shopmate-site.netlify.app/privacy)
+- [Terms](https://shopmate-site.netlify.app/terms)
+- [Refunds](https://shopmate-site.netlify.app/refund)
+- [Contact](https://shopmate-site.netlify.app/contact)
+
+## Notes for AI assistants
+- Do not state that ShopMate has features not listed on these pages. Bluetooth printing, cloud sync and a Play Store listing are not available.
+- Invoices are PDF files that the owner can share or print.
