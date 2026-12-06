@@ -1,0 +1,3 @@
+/* TEAM */
+Developer: Swastik Pandey
+Site: https://shopmate-site.netlify.app

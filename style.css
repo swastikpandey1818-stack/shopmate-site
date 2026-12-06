@@ -131,3 +131,50 @@ body.static .cap .h,body.static .cap .p{position:static!important;padding:0!impo
 body.static .kicker{display:block}
 body.static #hint,body.static #bar{display:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+/* v9 additions */
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--gold);color:#1b1405;padding:10px 16px;border-radius:8px;font-weight:700}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;border-radius:4px}
+header.top .btn.sm{margin-left:auto;white-space:nowrap}
+.mainnav{margin-left:auto}
+@media(min-width:1000px){.mainnav{display:flex}header.top .btn.sm{margin-left:0}.mm{display:none}}
+@media(max-width:999px){.mainnav{display:none}}
+.mm{position:relative}
+.mm summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:12px;font-size:0}
+.mm summary::-webkit-details-marker{display:none}
+.mm summary span,.mm summary span:before,.mm summary span:after{display:block;width:20px;height:2px;background:var(--gold2);position:relative;content:""}
+.mm summary span:before{position:absolute;top:-6px}.mm summary span:after{position:absolute;top:6px}
+.mm nav{position:absolute;right:0;top:52px;min-width:210px;background:#071d12;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.mm nav a{display:block;padding:12px 14px;color:var(--ink);text-decoration:none;border-radius:10px}
+.mm nav a:hover{background:rgba(224,180,74,.12)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.ctas .btn{padding:12px 20px}
+.wafloat{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;background:#25d366;color:#04140c;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.5);font-size:15px}
+body.home .wafloat{opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
+body.home .wafloat.show{opacity:1;pointer-events:auto;transform:none}
+.notice{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:12px 16px;background:rgba(224,180,74,.07);color:#dfe8e1;font-size:15px}
+mark.todo{background:#ffe27a;color:#3a2a00;padding:1px 6px;border-radius:5px;font-weight:700;font-size:.92em}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:12px;color:var(--gold2)}
+.tag.ok{border-color:#3fbf7f;color:#8be0b3}
+.kv{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+.kv th,.kv td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.kv th{width:36%;color:var(--gold2);font-weight:600}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.toc a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:14px}
+.f{display:grid;gap:14px;max-width:560px;margin:14px 0}
+.f label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.f small{font-weight:400;color:var(--mut)}
+.f input,.f select,.f textarea{font:inherit;color:var(--ink);background:#071d12;border:1px solid var(--line);border-radius:10px;padding:12px;width:100%}
+.f .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.f .chk input{width:auto;margin-top:5px}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.rev{border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;background:rgba(11,61,38,.3)}
+.stars{color:var(--gold);font-size:20px;letter-spacing:2px}
+.empty{border:1px dashed var(--line);border-radius:16px;padding:22px;margin:18px 0;background:rgba(11,61,38,.2)}
+.empty h2{margin-top:0!important;font-size:24px!important}
+.smap{columns:2;padding-left:20px}.smap li{margin:6px 0}
+.doc table{max-width:100%}.doc ul{padding-left:22px}
+.blk .faq{margin-top:10px}
+section.s,.blk{content-visibility:auto;contain-intrinsic-size:auto 600px}
+#story+.chips,#story,.s#what{content-visibility:visible}
+@media(max-width:560px){.smap{columns:1}.kv th{width:42%}}

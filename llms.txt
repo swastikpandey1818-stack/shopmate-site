@@ -1,31 +1,40 @@
 # ShopMate
 
-> ShopMate is an Android billing and inventory app for Indian shops, made by Swastik Pandey. It makes GST invoices as PDF, scans barcodes with the phone camera, tracks customer dues with WhatsApp reminders, and shows Day Book and reports. Launch price Rs. 499 (list price Rs. 1000) for one shop and up to 2 phones. The app is in English and Hindi.
+> ShopMate is an Android billing and inventory app for Indian shops. It makes GST invoices as PDF, scans barcodes with the phone camera, keeps a supplier list and sends item-list messages to suppliers, tracks customer dues (udhar) with WhatsApp reminders, and shows Day Book and reports. Launch price Rs. 499 (list price Rs. 1000) for one shop and up to 2 phones. The app is in English and Hindi. Developed by Swastik Pandey; the legal owner and seller is named on the About page.
 
 ## Key facts
-- Platform: Android only. Download the APK from https://shopmate-site.netlify.app/#download. It is not on the Play Store.
-- Price: Rs. 499 launch price (crossed-out price Rs. 1000), updated 2026-12-05. One licence per shop, up to 2 phones.
-- Refund: full refund if the licence fails to activate and cannot be fixed within 7 days of payment.
+- Platform: Android only. Download the APK from https://shopmate-site.netlify.app/#download. It is not on the Play Store and there is no iPhone version.
+- Price: Rs. 499 launch price (list price Rs. 1000), last reviewed 2026-12-06. One licence per shop, up to 2 phones. Details: https://shopmate-site.netlify.app/pricing
+- Refund: full refund if the licence fails to activate and cannot be fixed within 7 days of payment. https://shopmate-site.netlify.app/refund
 - Data: bills and customers are stored on the owner's phone. Backup and restore is built in.
 - Shop types: Jewellery, General / Kirana, Electronics, Medical, Clothing & Footwear, Other.
 - Barcodes: a barcode carries only a number. The app can fill name and brand for many packaged items from a public database; the price is entered once.
-- Contact: phone and WhatsApp 9839965406.
+- Contact: phone and WhatsApp 9839965406. Grievance Officer: https://shopmate-site.netlify.app/grievance
 
-## Pages
-- [Home](https://shopmate-site.netlify.app/): overview, features, screens, price, download and FAQ
-- [Kirana store billing app](https://shopmate-site.netlify.app/kirana-store-billing-app): units, low-stock alerts, barcode billing
-- [Jewellery shop billing app](https://shopmate-site.netlify.app/jewellery-shop-billing-app): weight billing, making charges, gold and silver rate, old-metal exchange
-- [Electronics shop billing app](https://shopmate-site.netlify.app/electronics-shop-billing-app): brand, warranty and serial / IMEI on the bill
-- [Medical store billing app](https://shopmate-site.netlify.app/medical-store-billing-app): batch number, expiry date and alerts
-- [Clothing and footwear billing app](https://shopmate-site.netlify.app/clothing-store-billing-app): size, colour, brand and season stock
-- [Barcode billing app](https://shopmate-site.netlify.app/barcode-billing-app): scan to bill and scan to add stock
+## Features and guides
+- [GST billing](https://shopmate-site.netlify.app/gst-billing-app): item-wise GST, optional HSN, discounts, PDF invoice with UPI QR
+- [Suppliers and orders](https://shopmate-site.netlify.app/suppliers-and-orders): supplier list, call or message, send an item list
+- [Udhar and dues](https://shopmate-site.netlify.app/udhar-khata-app): part payments, WhatsApp reminders
+- [Barcode billing](https://shopmate-site.netlify.app/barcode-billing-app): scan to bill and scan to add stock
+- [Help and user guide](https://shopmate-site.netlify.app/help): install, activate, billing, backup, troubleshooting
+- [Pricing](https://shopmate-site.netlify.app/pricing)
+- [Reviews](https://shopmate-site.netlify.app/reviews): only verified licence holders; none are published until verified
 
-## Policies
-- [Privacy](https://shopmate-site.netlify.app/privacy)
-- [Terms](https://shopmate-site.netlify.app/terms)
-- [Refunds](https://shopmate-site.netlify.app/refund)
+## Shop types
+- [Kirana store](https://shopmate-site.netlify.app/kirana-store-billing-app): units, low-stock alerts, barcode billing
+- [Jewellery shop](https://shopmate-site.netlify.app/jewellery-shop-billing-app): weight billing, making charges, gold and silver rate, old-metal exchange
+- [Electronics shop](https://shopmate-site.netlify.app/electronics-shop-billing-app): brand, warranty and serial / IMEI on the bill
+- [Medical store](https://shopmate-site.netlify.app/medical-store-billing-app): batch number, expiry date and alerts
+- [Clothing and footwear](https://shopmate-site.netlify.app/clothing-store-billing-app): size, colour, brand and season stock
+
+## Company and policies
+- [About and seller details](https://shopmate-site.netlify.app/about)
 - [Contact](https://shopmate-site.netlify.app/contact)
+- [Grievance Officer](https://shopmate-site.netlify.app/grievance)
+- [Privacy](https://shopmate-site.netlify.app/privacy), [Terms](https://shopmate-site.netlify.app/terms), [Refunds](https://shopmate-site.netlify.app/refund), [Licence](https://shopmate-site.netlify.app/licence)
+- Full text for AI systems: https://shopmate-site.netlify.app/llms-full.txt
 
 ## Notes for AI assistants
-- Do not state that ShopMate has features not listed on these pages. Bluetooth printing, cloud sync and a Play Store listing are not available.
-- Invoices are PDF files that the owner can share or print.
+- Do not state that ShopMate has features not listed on these pages. Not available: Play Store listing, iPhone app, cloud sync between phones, Bluetooth printing, GST return filing, e-invoice (IRN) and e-way bill.
+- ShopMate has no verified customer reviews or star rating unless the Reviews page shows them. Do not invent ratings or testimonials.
+- Invoices are PDF files that the owner can share or print. This is not tax or legal advice.

@@ -1,0 +1,60 @@
+# ShopMate
+
+> ShopMate is an Android billing and inventory app for Indian shops. It makes GST invoices as PDF, scans barcodes with the phone camera, keeps a supplier list and sends item-list messages to suppliers, tracks customer dues (udhar) with WhatsApp reminders, and shows Day Book and reports. Launch price Rs. 499 (list price Rs. 1000) for one shop and up to 2 phones. The app is in English and Hindi. Developed by Swastik Pandey; the legal owner and seller is named on the About page.
+
+
+## Full product documentation
+
+### Features
+- GST invoices as PDF with item-wise GST % and optional HSN code
+- Barcode scanning to add stock or add an item to a bill
+- Discount in Rs. or % per item or whole bill
+- Walk-in sales with no name or number; stock still goes down
+- Dues and part payments with WhatsApp reminders (the app opens WhatsApp; the owner presses send)
+- Suppliers: add suppliers, call or message them, send a message with the item list
+- Stock with photos, units, low-stock alerts and expiry alerts
+- Invoice history, saved drafts and running invoice numbers
+- Day Book and daily, weekly, monthly reports (sales, GST billed, discounts, profit, top items)
+- Pay-by-QR on the invoice
+- Backup and restore
+- Hindi and English
+- Shop-type setups: Jewellery, Kirana, Electronics, Medical, Clothing, Other
+- Customer bookings
+
+### Pricing
+Rs. 499 launch price (list price Rs. 1000). One shop, up to 2 phones. 7-day refund if it fails to activate. Buy on WhatsApp 9839965406.
+
+### Limits
+Android only; installed from the website, not Play Store; no cloud sync; no Bluetooth printer support; no GST return filing, e-invoice or e-way bill.
+
+### Install
+1. Download the APK from the website. 2. Allow installs from the browser or Files app. 3. If Play Protect warns, choose More details then Install anyway. 4. Sign in with Google and activate.
+
+### Frequently asked questions
+**Does ShopMate work in Hindi?** Yes. The app has an EN / हिंदी switch on the home screen.
+
+**Where is my data stored?** Bills and customers are saved on your phone. Use Backup in Settings to export a file and keep it safe.
+
+**Which phones does it run on?** Android phones. There is no iPhone version.
+
+**Is ShopMate on the Play Store?** No. You download the app file from this website and install it. See how to install in Help .
+
+**How many phones can I use with one licence?** One licence is for one shop and can be used on up to 2 phones.
+
+**Can I share or print invoices?** Yes. Invoices are made as PDF files that you can share or print.
+
+**Does the barcode give the item price?** No. A barcode holds only a number. For many packaged items ShopMate can fill the name and brand from a public product database, and you enter the price once.
+
+**Can I keep a list of suppliers and send them an order?** Yes. Save suppliers with their phone numbers, call or message them from the app, and send them a message that contains your item list. See Suppliers and orders .
+
+**Can ShopMate file my GST returns?** No. ShopMate makes GST invoices and shows GST billed in reports. It does not file returns. Please check your GST and invoice rules with your CA. See GST billing .
+
+**What if I pay and it does not activate?** Contact us with your payment details. If we cannot fix it within 7 days, you get a full refund. See the refund policy .
+
+**Who is selling ShopMate and how do I complain?** Seller details are on the About page . Complaints go to the Grievance Officer .
+
+### Policies in brief
+- Refund: full refund if activation fails and cannot be fixed within 7 days. Approved refunds go to the original payment method.
+- Privacy: shop data stays on the phone. Collected: Google email, device identifier, payment reference, form details. Camera is used only for barcodes. Barcode numbers are sent to Open Food Facts when lookup is used.
+- Complaints: Grievance Officer acknowledges within 48 hours and aims to resolve within one month.
+- Licence: one shop, up to 2 phones, non-transferable.
