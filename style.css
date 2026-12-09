@@ -227,3 +227,12 @@ section.s,.blk{content-visibility:auto;contain-intrinsic-size:auto 600px}
  .tm{height:34px;padding:0 7px}.tm-i{width:15px;height:15px}
  .mm summary{width:36px;height:36px}
 }
+
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:12px;max-width:100%}
+table.cmp{border-collapse:collapse;min-width:640px;width:100%;font-size:15px;line-height:1.45}
+.cmp th,.cmp td{border:1px solid rgba(128,128,128,.4);padding:10px 12px;text-align:left;vertical-align:top}
+.cmp thead th{background:rgba(128,128,128,.14)}
+.cmp tbody th{font-weight:700;white-space:nowrap}
+dl.gloss{max-width:780px;margin:8px 0 0}
+dl.gloss dt{font-weight:700;font-size:19px;margin:26px 0 4px;scroll-margin-top:90px}
+dl.gloss dd{margin:0;line-height:1.65}
