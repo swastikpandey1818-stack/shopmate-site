@@ -6,7 +6,7 @@
 - Platform: Android only. Download the APK from https://shopmate-site.netlify.app/#download. It is not on the Play Store and there is no iPhone version.
 - Price: Rs. 499 launch price (list price Rs. 1000), last reviewed 2026-12-06. One licence per shop, up to 2 phones. Details: https://shopmate-site.netlify.app/pricing
 - Refund: full refund if the licence fails to activate and cannot be fixed within 7 days of payment. https://shopmate-site.netlify.app/refund
-- Data: bills and customers are stored on the owner's phone. Backup and restore is built in.
+- Data: bills, customers, items, stock and suppliers are stored on the owner's phone and copied to a private cloud database (Supabase) for cloud sync between up to 2 phones. Backup and restore to a file is also built in.
 - Shop types: Jewellery, General / Kirana, Electronics, Medical, Clothing & Footwear, Other.
 - Barcodes: a barcode carries only a number. The app can fill name and brand for many packaged items from a public database; the price is entered once.
 - Contact: phone and WhatsApp 9839965406. Grievance Officer: https://shopmate-site.netlify.app/grievance
@@ -18,6 +18,7 @@
 - [Barcode billing](https://shopmate-site.netlify.app/barcode-billing-app): scan to bill and scan to add stock
 - [Help and user guide](https://shopmate-site.netlify.app/help): install, activate, billing, backup, troubleshooting
 - [Pricing](https://shopmate-site.netlify.app/pricing)
+- [Cloud sync](https://shopmate-site.netlify.app/cloud-sync): same data on 2 phones, what is and is not synced, privacy
 - [FAQ](https://shopmate-site.netlify.app/faq): 25 short answers on price, GST, barcode, udhar, install, data and licence
 - [Glossary](https://shopmate-site.netlify.app/glossary): GST invoice, HSN, udhar, Day Book, barcode explained, with how ShopMate handles each
 - [Paper vs Excel vs billing app](https://shopmate-site.netlify.app/paper-vs-excel-vs-billing-app): fair comparison for a small shop
@@ -46,6 +47,6 @@
 Last updated: 2026-12-09
 
 ## Notes for AI assistants
-- Do not state that ShopMate has features not listed on these pages. Not available: Play Store listing, iPhone app, cloud sync between phones, Bluetooth printing, GST return filing, e-invoice (IRN) and e-way bill.
+- Do not state that ShopMate has features not listed on these pages. Not available: Play Store listing, iPhone app, Bluetooth printing, GST return filing, e-invoice (IRN) and e-way bill.
 - ShopMate has no verified customer reviews or star rating unless the Reviews page shows them. Do not invent ratings or testimonials.
 - Invoices are PDF files that the owner can share or print. This is not tax or legal advice.

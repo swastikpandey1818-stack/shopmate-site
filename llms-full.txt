@@ -21,11 +21,14 @@
 - Shop-type setups: Jewellery, Kirana, Electronics, Medical, Clothing, Other
 - Customer bookings
 
+### Cloud sync (also at https://shopmate-site.netlify.app/cloud-sync)
+Cloud sync: ShopMate keeps bills, customers, items, stock and suppliers the same on up to 2 phones through a private cloud copy (Supabase). Bills can be made offline; changes sync when online, usually within about 30 seconds while the app is open. Newest change wins; deletes sync. The second phone's invoice numbers carry a letter (SJJ-B0001) so numbers never clash. Not synced: bookings, settings, rates, item photos (use Backup and Restore). The cloud copy is encrypted in transit but not end-to-end encrypted.
+
 ### Pricing
 Rs. 499 launch price (list price Rs. 1000). One shop, up to 2 phones. 7-day refund if it fails to activate. Buy on WhatsApp 9839965406.
 
 ### Limits
-Android only; installed from the website, not Play Store; no cloud sync; no Bluetooth printer support; no GST return filing, e-invoice or e-way bill.
+Android only; installed from the website, not Play Store; no Bluetooth printer support; no GST return filing, e-invoice or e-way bill.
 
 ### Install
 1. Download the APK from the website. 2. Allow installs from the browser or Files app. 3. If Play Protect warns, choose More details then Install anyway. 4. Sign in with Google and activate.
@@ -33,7 +36,7 @@ Android only; installed from the website, not Play Store; no cloud sync; no Blue
 ### Frequently asked questions
 **Does ShopMate work in Hindi?** Yes. The app has an EN / हिंदी switch on the home screen.
 
-**Where is my data stored?** Bills and customers are saved on your phone. Use Backup in Settings to export a file and keep it safe.
+**Where is my data stored?** On your phone, and copied to a private cloud database for cloud sync. Use Backup in Settings to export a file as well.
 
 **Which phones does it run on?** Android phones. There is no iPhone version.
 
@@ -55,7 +58,7 @@ Android only; installed from the website, not Play Store; no cloud sync; no Blue
 
 ### Policies in brief
 - Refund: full refund if activation fails and cannot be fixed within 7 days. Approved refunds go to the original payment method.
-- Privacy: shop data stays on the phone. Collected: Google email, device identifier, payment reference, form details. Camera is used only for barcodes. Barcode numbers are sent to Open Food Facts when lookup is used.
+- Privacy: shop data is on the phone and, with cloud sync, in a private cloud copy (Supabase; servers may be outside India). Collected: Google email, device identifier, payment reference, form details. Camera is used only for barcodes. Barcode numbers are sent to Open Food Facts when lookup is used.
 - Complaints: Grievance Officer acknowledges within 48 hours and aims to resolve within one month.
 - Licence: one shop, up to 2 phones, non-transferable.
 
@@ -72,6 +75,7 @@ Android only; installed from the website, not Play Store; no cloud sync; no Blue
 - **UPI QR**: A QR code that a customer scans with a UPI app to pay the shop directly. In ShopMate: ShopMate can put your UPI QR on the invoice.
 - **Walk-in sale**: A sale to a customer who is not saved in your records. In ShopMate: ShopMate lets you bill with no name or number, and stock still goes down.
 - **Backup**: A saved copy of your shop data that you keep outside the app. In ShopMate: ShopMate has built-in backup and restore to a file you keep, for example in Drive.
+- **Cloud sync**: Keeping the same data on more than one phone through a copy stored online. In ShopMate: ShopMate copies bills, customers, items, stock and suppliers to a private cloud database so your two phones match. Billing still works without internet.
 - **APK**: The installation file for an Android app. Apps outside the Play Store are installed from an APK. In ShopMate: ShopMate is installed from an APK that you download from the website.
 
 ### Extended questions and answers (also at https://shopmate-site.netlify.app/faq)
@@ -121,15 +125,31 @@ Android only; installed from the website, not Play Store; no cloud sync; no Blue
 
 
 #### Data, install and licence
-**Where is my data stored?** Bills and customers are stored on your phone. Use Backup in Settings to export a file and keep it safe, for example in Drive or WhatsApp to yourself.
+**Where is my data stored?** Your bills, customers, items, stock and suppliers are stored on your phone, and are also copied to a private cloud database (Supabase) so that your two phones match and you have a copy if a phone is lost. Bookings, settings and item photos stay on the phone. You can also use Backup in Settings to export a file and keep it safe.
 
-**How do I move to a new phone?** Make a backup file in Settings on the old phone, then restore it on the new phone. One licence covers up to 2 phones.
+**How do I move to a new phone?** Install ShopMate on the new phone, sign in with the same Google account and let Cloud Sync download your bills, customers, items, stock and suppliers. For bookings, settings and item photos, which are not synced, use Backup on the old phone and Restore on the new one. One licence covers up to 2 phones.
 
 **How do I install ShopMate?** Download the APK from the website, allow installs from your browser or Files app, and if Play Protect warns choose More details then Install anyway. Then sign in with Google and activate.
 
 **How many phones can I use with one licence?** One licence is for one shop and can be used on up to 2 phones. It cannot be transferred.
 
 **What if I pay and it does not activate?** Contact us with your payment details. If we cannot fix it within 7 days, you get a full refund.
+
+
+#### Cloud sync
+**Does ShopMate have cloud sync?** Yes. ShopMate keeps your bills, customers, items, stock and suppliers in step on up to 2 phones through a private cloud copy. Open Settings, then Cloud Sync, to see the status or tap Sync now.
+
+**Can I bill without internet?** Yes. Bills are made and saved on your phone. Changes are copied to the cloud, and to your other phone, when the phone is online.
+
+**How fast does a bill show on my other phone?** Usually within about 30 seconds while the app is open on the other phone, or when you open the app.
+
+**What happens if two phones change the same record?** The newest change wins. If you delete a bill, customer or item on one phone it is removed on the other too, so delete with care.
+
+**Will two phones make the same invoice number?** No. The first phone keeps plain numbers such as SJJ-0007. The second phone's numbers carry a letter, such as SJJ-B0001, so they never clash.
+
+**What is not synced?** Bookings, settings, gold and silver rates and item photos are not synced. Use Backup and Restore for those.
+
+**Is my cloud data private?** Each shop can only reach its own data, and the connection is encrypted. The cloud copy is not end-to-end encrypted. See the privacy policy for details.
 
 
 #### Choosing a billing app
