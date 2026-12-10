@@ -6,6 +6,7 @@ function apply(n){
  if(a)a.media=n==='classic'?'not all':'all';
  if(b)b.media=n==='classic'?'all':'not all';
  d.setAttribute('data-theme',n);
+ var cs=document.querySelector('meta[name="color-scheme"]');if(cs)cs.setAttribute('content',n==='classic'?'dark':'light');
  var m=document.querySelector('meta[name="theme-color"]');
  if(m)m.setAttribute('content',n==='classic'?'#04140c':'#f3ecda');
 }

@@ -22,7 +22,10 @@
 - Customer bookings
 
 ### Cloud sync (also at https://shopmate-site.netlify.app/cloud-sync)
-Cloud sync: ShopMate keeps bills, customers, items, stock and suppliers the same on up to 2 phones through a private cloud copy (Supabase). Bills can be made offline; changes sync when online, usually within about 30 seconds while the app is open. Newest change wins; deletes sync. The second phone's invoice numbers carry a letter (SJJ-B0001) so numbers never clash. Not synced: bookings, settings, rates, item photos (use Backup and Restore). The cloud copy is encrypted in transit but not end-to-end encrypted.
+Cloud sync (not in the current download, version 1.4; arrives in the next app update): ShopMate keeps bills, customers, items, stock and suppliers the same on up to 2 phones through a private cloud copy (Supabase). Bills can be made offline; changes sync when online, usually within about 30 seconds while the app is open. Newest change wins; deletes sync. The second phone's invoice numbers carry a letter (SJJ-B0001) so numbers never clash. Not synced: bookings, settings, rates, item photos (use Backup and Restore). The cloud copy is encrypted in transit but not end-to-end encrypted.
+
+### Current download
+Version 1.4.0, about 31 MB, for 64-bit (arm64) Android phones. SHA-256: ed95dd356f078fa05e3e1f4745a18f3928be1242f4272049be3636ff180849bd
 
 ### Pricing
 Rs. 499 launch price (list price Rs. 1000). One shop, up to 2 phones. 7-day refund if it fails to activate. Buy on WhatsApp 9839965406.
@@ -36,7 +39,7 @@ Android only; installed from the website, not Play Store; no Bluetooth printer s
 ### Frequently asked questions
 **Does ShopMate work in Hindi?** Yes. The app has an EN / हिंदी switch on the home screen.
 
-**Where is my data stored?** On your phone, and copied to a private cloud database for cloud sync. Use Backup in Settings to export a file as well.
+**Where is my data stored?** On your phone. With cloud sync (next app update) also in a private cloud database. Use Backup in Settings to export a file as well. Cloud sync is not in the current download (version 1.4). It arrives in the next app update.
 
 **Which phones does it run on?** Android phones. There is no iPhone version.
 
@@ -58,7 +61,7 @@ Android only; installed from the website, not Play Store; no Bluetooth printer s
 
 ### Policies in brief
 - Refund: full refund if activation fails and cannot be fixed within 7 days. Approved refunds go to the original payment method.
-- Privacy: shop data is on the phone and, with cloud sync, in a private cloud copy (Supabase; servers may be outside India). Collected: Google email, device identifier, payment reference, form details. Camera is used only for barcodes. Barcode numbers are sent to Open Food Facts when lookup is used.
+- Privacy: shop data is on the phone and, with cloud sync (next app update), also in a private cloud copy (Supabase; servers may be outside India). Collected: Google email, device identifier, payment reference, form details. Camera is used only for barcodes. Barcode numbers are sent to Open Food Facts when lookup is used.
 - Complaints: Grievance Officer acknowledges within 48 hours and aims to resolve within one month.
 - Licence: one shop, up to 2 phones, non-transferable.
 
@@ -137,7 +140,7 @@ Android only; installed from the website, not Play Store; no Bluetooth printer s
 
 
 #### Cloud sync
-**Does ShopMate have cloud sync?** Yes. ShopMate keeps your bills, customers, items, stock and suppliers in step on up to 2 phones through a private cloud copy. Open Settings, then Cloud Sync, to see the status or tap Sync now.
+**Does ShopMate have cloud sync?** Yes. ShopMate keeps your bills, customers, items, stock and suppliers in step on up to 2 phones through a private cloud copy. Open Settings, then Cloud Sync, to see the status or tap Sync now. Cloud sync is not in the current download (version 1.4). It arrives in the next app update.
 
 **Can I bill without internet?** Yes. Bills are made and saved on your phone. Changes are copied to the cloud, and to your other phone, when the phone is online.
 
@@ -161,4 +164,4 @@ Android only; installed from the website, not Play Store; no Bluetooth printer s
 ### Paper vs Excel vs billing app (also at https://shopmate-site.netlify.app/paper-vs-excel-vs-billing-app)
 Few bills a day and no credit: paper or a simple Excel sheet is enough. Many bills, credit customers, stock or GST invoices on a phone: a billing app saves time and mistakes. ShopMate fits Android phones; it is not the right tool for iPhone users or for GST returns, e-invoice, e-way bill or Bluetooth printing.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10

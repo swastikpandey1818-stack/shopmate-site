@@ -118,7 +118,7 @@ details p{color:var(--mut);margin:0 0 16px}
 /* footer: deep walnut */
 .foot{padding:56px 22px 38px;background:radial-gradient(60% 80% at 100% 0%,rgba(135,169,107,.16),transparent 60%),var(--walnut-d);color:#d8cdbb;font-size:15px}
 .fcols{max-width:1120px;margin:0 auto;display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.foot h4{margin:0 0 12px;color:#fbf7ec;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-family:"Instrument Sans",system-ui,sans-serif;font-weight:700}
+.foot h4,.foot .fh{margin:0 0 12px;color:#fbf7ec;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-family:"Instrument Sans",system-ui,sans-serif;font-weight:700}
 .foot a{display:block;color:#d8cdbb;text-decoration:none;padding:3px 0}.foot a:hover{color:var(--amber-l)}
 .brand2{font-size:26px;color:#fbf7ec!important;margin-bottom:6px}
 .foot p a{display:inline;color:var(--amber-l);text-decoration:underline}
@@ -236,3 +236,19 @@ table.cmp{border-collapse:collapse;min-width:640px;width:100%;font-size:15px;lin
 dl.gloss{max-width:780px;margin:8px 0 0}
 dl.gloss dt{font-weight:700;font-size:19px;margin:26px 0 4px;scroll-margin-top:90px}
 dl.gloss dd{margin:0;line-height:1.65}
+
+.sha{display:block;word-break:break-all;font-size:13px;line-height:1.5;margin:6px 0}
+.foot .fh{display:block}
+
+.kv th,.kv td,table td,table th{overflow-wrap:anywhere}
+
+.rel{border:1px solid rgba(128,128,128,.4);border-radius:16px;padding:16px 18px;margin:14px 0}
+.rel h2{margin:0 0 4px;font-size:22px}
+.rel .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:2px 10px;border-radius:99px;border:1px solid currentColor;margin-left:10px;vertical-align:middle}
+.asset{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(128,128,128,.3)}
+.asset .meta{flex:1 1 260px;min-width:0;overflow-wrap:anywhere}
+.asset .meta>*{display:block}
+.asset .btn{flex:0 0 auto}
+.notes summary{cursor:pointer;margin-top:10px;font-weight:600}
+.notes-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+#rel-jump{max-width:100%;padding:8px;font:inherit}
