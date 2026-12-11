@@ -2,11 +2,16 @@
 """Update the website after you publish a new ShopMate APK. Run it from the site folder.
   python3 set_release.py /path/to/ShopMate.apk 1.5.0            (new APK, still no cloud sync in it)
   python3 set_release.py /path/to/ShopMate.apk 1.5.0 --has-sync (new APK includes cloud sync)
+  add  --link https://...  to point every download button at a specific file
 It works out the real SHA-256 and size from the APK file itself, and rewrites the download box,
 the structured data and the llms files. With --has-sync it also removes the notes that say cloud
 sync is "coming in the next update". Then push the site as usual."""
 import hashlib, json, os, re, sys, datetime
-args = [a for a in sys.argv[1:] if not a.startswith('--')]
+link = None
+argv = sys.argv[1:]
+if '--link' in argv:
+    i = argv.index('--link'); link = argv[i + 1] if i + 1 < len(argv) else None; del argv[i:i + 2]
+args = [a for a in argv if not a.startswith('--')]
 if len(args) != 2 or not os.path.isfile(args[0]): sys.exit(__doc__)
 apk, ver = args; has_sync = '--has-sync' in sys.argv
 data = open(apk, 'rb').read(); sha = hashlib.sha256(data).hexdigest(); mb = round(len(data) / 1e6)
@@ -57,4 +62,10 @@ if has_sync:
 for f in files:
     t = rd(f); t2 = re.sub(r'(Last updated:? )\d{4}-\d\d-\d\d', r'\g<1>' + today, t)
     if t2 != t: wr(f, t2)
+if link:
+    old = 'https://github.com/swastikpandey1818-stack/shopmate-site/releases/latest/download/ShopMate.apk'
+    for f in files:
+        t = rd(f)
+        if old in t: wr(f, t.replace(old, link))
+    print('Download links now point to', link)
 print('Version %s, %d MB, SHA-256 %s' % (ver, mb, sha)); print('Cloud sync notes removed.' if has_sync else 'Cloud sync notes kept.')
