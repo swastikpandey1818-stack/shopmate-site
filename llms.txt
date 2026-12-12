@@ -10,7 +10,7 @@
 - Data: bills, customers, items, stock and suppliers are stored on the owner's phone and copied to a private cloud database (Supabase) for cloud sync between up to 2 phones. Backup and restore to a file is also built in.
 - Shop types: Jewellery, General / Kirana, Electronics, Medical, Clothing & Footwear, Other.
 - Barcodes: a barcode carries only a number. The app can fill name and brand for many packaged items from a public database; the price is entered once.
-- Contact: phone and WhatsApp 9839965406. Grievance Officer: https://shopmate-site.netlify.app/grievance
+- Contact: phone and WhatsApp 9161031751. Grievance Officer: https://shopmate-site.netlify.app/grievance
 
 ## Features and guides
 - [GST billing](https://shopmate-site.netlify.app/gst-billing-app): item-wise GST, optional HSN, discounts, PDF invoice with UPI QR

@@ -28,7 +28,7 @@ Cloud sync: ShopMate keeps bills, customers, items, stock and suppliers the same
 Version 1.5.0, about 30 MB, for 64-bit (arm64) Android phones. SHA-256: 4c6922c42c649b34ddd621daba1e838c5af0c40c3b6401a1037b4b6c07b87bed
 
 ### Pricing
-Rs. 499 launch price (list price Rs. 1000). One shop, up to 2 phones. 7-day refund if it fails to activate. Buy on WhatsApp 9839965406.
+Rs. 499 launch price (list price Rs. 1000). One shop, up to 2 phones. 7-day refund if it fails to activate. Buy on WhatsApp 9161031751.
 
 ### Limits
 Android only; installed from the website, not Play Store; no Bluetooth printer support; no GST return filing, e-invoice or e-way bill.
