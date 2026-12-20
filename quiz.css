@@ -1,0 +1,33 @@
+/* Shop quiz (v19). Works with both looks: only uses --ink, --line, --mut and falls back for the rest. */
+.qz-hero{padding:8px 0 18px}
+.qz-hero h1 em{font-style:italic}
+.qz{max-width:720px;margin:0 auto 34px}
+.qz-card{border:1px solid var(--line);border-radius:24px;padding:26px 22px;background:var(--paper,rgba(255,255,255,.05));color:var(--ink)}
+.qz-meta{margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut,inherit);opacity:.9}
+.qz-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:20px}
+.qz-bar span{display:block;height:100%;background:var(--amber,var(--gold,#d5851f));border-radius:99px;transition:width .35s}
+.qz-q{margin:0 0 18px;font-size:clamp(22px,5.4vw,30px);line-height:1.25;outline:none}
+.qz-opts{display:grid;gap:10px}
+.qz-opt{font:inherit;font-size:17px;text-align:left;width:100%;padding:15px 16px;border-radius:16px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;min-height:52px;transition:border-color .15s,background .15s,transform .1s}
+.qz-opt:hover,.qz-opt:focus-visible{border-color:var(--amber,var(--gold,#d5851f));background:rgba(213,133,31,.10)}
+.qz-opt:active{transform:scale(.99)}
+.qz-back{font:inherit;font-size:15px;margin-top:18px;padding:8px 0;background:none;border:0;color:var(--mut,inherit);text-decoration:underline;cursor:pointer}
+.qz-p{margin:0 0 16px;line-height:1.55}
+.qz-ctas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.qz-score{position:relative;width:140px;height:140px;margin:6px auto 8px}
+.qz-ring0{fill:none;stroke:var(--line);stroke-width:12}
+.qz-ring1{fill:none;stroke:#2e9d57;stroke-width:12;stroke-linecap:round}
+.qz-b0 .qz-ring1{stroke:#d93a3a}.qz-b1 .qz-ring1{stroke:#e08a1e}
+.qz-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.qz-num strong{font-size:46px}.qz-num span{font-size:13px;margin-top:4px;color:var(--mut,inherit)}
+.qz-band{text-align:center;font-size:20px;font-weight:700;margin:0 0 6px}
+.qz-note{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--mut,inherit)}
+.qz-h3{margin:22px 0 10px;font-size:20px}
+.qz-tips{display:grid;gap:10px}
+.qz-tip{border:1px solid var(--line);border-left:5px solid #d93a3a;border-radius:14px;padding:12px 14px}
+.qz-tq{margin:0 0 4px;font-weight:700}
+.qz-tt{margin:0;line-height:1.5}
+.qz-cta{margin-top:22px;text-align:center}
+.qz-cta .qz-ctas{justify-content:center}
+.qz-big{font-size:18px;padding:15px 28px}
+@media (prefers-reduced-motion:reduce){.qz-bar span,.qz-opt{transition:none}}
