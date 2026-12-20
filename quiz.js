@@ -54,7 +54,7 @@
     keeper: Q('keeper', ['Are you a shopkeeper?', 'क्या आप दुकानदार हैं?'], [['Yes, I run a shop', 'हाँ, मेरी दुकान है', 0], ['No', 'नहीं', 0]]),
     shop: Q('shop', ['Which type of shop do you own?', 'आपकी दुकान किस तरह की है?'], SHOPS.map(function (s) { return [s[1], s[2], 0]; })),
     rcpt: Q('rcpt', ['How do you hand over receipts to your customers?', 'ग्राहक को रसीद कैसे देते हैं?'],
-      [['Hand-written receipt', 'हाथ की रसीद', 1], ['Nothing', 'कुछ नहीं', 0], ['I note it in a diary', 'डायरी में लिख लेता हूँ', 1], ['Offline software or Excel', 'ऑफ़लाइन सॉफ़्टवेयर या Excel', 2], ["I don't know", 'पता नहीं', 0]],
+      [['Hand-written receipt', 'हाथ की रसीद', 1], ['Nothing', 'कुछ नहीं', 0], ['I note it in a diary', 'डायरी में लिख लेता हूँ', 1], ['Offline Excel', 'ऑफ़लाइन Excel', 1], ['A billing app', 'बिलिंग ऐप', 2], ["I don't know", 'पता नहीं', 0]],
       ['Give every customer a proper bill. ShopMate makes item-wise GST invoices as PDF that you can share or print.',
        'हर ग्राहक को सही बिल दीजिए। ShopMate आइटम-वाइज़ GST इनवॉइस PDF में बनाता है, जिसे शेयर या प्रिंट कर सकते हैं।']),
     dues: Q('dues', ['Do your customers take items or valuables on udhaar or dues?', 'क्या आपके ग्राहक सामान या क़ीमती चीज़ें उधार / बकाया पर लेते हैं?'],
