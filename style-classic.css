@@ -225,3 +225,15 @@ dl.gloss dd{margin:0;line-height:1.65}
 .notes summary{cursor:pointer;margin-top:10px;font-weight:600}
 .notes-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
 #rel-jump{max-width:100%;padding:8px;font:inherit}
+
+/* first-screen intro (v18) */
+#intro{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 24px 80px;transition:opacity .4s,visibility .4s}
+#intro .i-h{margin:0;font-size:clamp(28px,7.4vw,56px);line-height:1.1;color:#fbf7ec;font-weight:600;text-shadow:0 2px 26px rgba(0,0,0,.7);max-width:18ch}
+#intro .i-s{margin:14px 0 0;font-size:clamp(15px,4vw,19px);color:#f3ecda;max-width:34ch;text-shadow:0 1px 14px rgba(0,0,0,.85)}
+#intro .i-b{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+#intro .btn.ghost{color:#fbf7ec;border-color:rgba(251,247,236,.55)}
+#intro .btn.ghost:hover{background:rgba(251,247,236,.12)}
+#intro .i-t{margin:16px 0 0;font-size:13px;color:var(--amber-l,var(--gold2,#e6b450));max-width:34ch}
+body.static #intro{position:relative;inset:auto;background:#1a120b;padding:84px 22px 26px}
+.mm nav a.mact{border-top:1px solid var(--line);margin-top:4px;font-weight:700}
+.mm nav{max-height:calc(100svh - 70px);overflow-y:auto}
